@@ -86,7 +86,7 @@ export default function App() {
               <Text style={{ fontSize: size}}>⚙</Text>
             )
           }}
-        />
+        /> 
       </Tab.Navigator>
     </NavigationContainer>
   )
