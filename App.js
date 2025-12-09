@@ -83,7 +83,7 @@ export default function App() {
           options={{
             tabBarLabel: 'Setting',
             tabBarIcon: ({color, size}) => (
-              <Text style={{ fontSize: size}}>💼</Text>
+              <Text style={{ fontSize: size}}>⚙</Text>
             )
           }}
         />
