@@ -8,45 +8,47 @@ export default function SettingScreen() {
         <View style={styles.content}>
 
             <View style={styles.card}>
-                <Text style={styles.cardTitle}>การตั่งค่า</Text>
+                <Text style={styles.cardTitle}>Settingsา</Text>
                 <View style={styles.card}>
                 <Text style={styles.cardText}>
-                    ข้อมูลส่วนตัว
+                    personal information
                 </Text>
                 </View>
                 <View style={styles.card}>
                 <Text style={styles.cardText}>
-                    นโยบายความเป็นส่วนตัว
+                    Privacy Policy
                 </Text>
                 </View>
                 <View style={styles.card}>
                 <Text style={styles.cardText}>
-                    ภาษา
+                    
+language
                 </Text>
                 </View>
                 <View style={styles.card}>
                 <Text style={styles.cardText}>
-                    ตั่งค่าการแจ้งเตือน
+                    
+Set up notifications
                 </Text>
                 </View>
                 <View style={styles.card}>
                 <Text style={styles.cardText}>
-                    คือมือการใช้งาน
+                    is the user's hand
                 </Text>
                 </View>
                 <View style={styles.card}>
                 <Text style={styles.cardText}>
-                    ติดต่อฝ่ายประชาสัมพันธ์
+                    Contact the public relations department.
                 </Text>
                 </View>
                 <View style={styles.card}>
                 <Text style={styles.cardText}>
-                    เวอร์ชั่น
+                    Version 9.9.9.9.99
                 </Text>
                 </View>
                 <View style={styles.exitcard}>
                 <Text style={styles.cardText}>
-                    ออกจากระบบ
+                    Log out
                 </Text>
                 </View>
             </View>

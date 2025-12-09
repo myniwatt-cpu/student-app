@@ -15,8 +15,8 @@ export default function App() {
     <NavigationContainer>
       <Tab.Navigator
         screenOptions={{
-          tabBarActiveTintColor: '#f873ffff',
-          tabBarInactiveTintColor: '#999',
+          tabBarActiveTintColor: '#262727ff',
+          tabBarInactiveTintColor: '#706f6fff',
           tabBarStyle: {
             backgroundColor: '#fff',
             paddingBottom: 8,
@@ -31,7 +31,7 @@ export default function App() {
             marginTop: 2,
           },
           headerStyle: {
-            backgroundColor: '#ff70fdff',
+            backgroundColor: '#94ebeeff',
             elevation: 5,
             shadowOpacity: 0.3,
             shadowRadius: 5,
@@ -56,29 +56,29 @@ export default function App() {
         />
 
         <Tab.Screen
-          name='ข้อมูลของนักเรียนร่วมห้อง'
+          name='ข้อมูลนักเรียน'
           component={AllStudentScreen}
           options={{
             tabBarLabel: 'Allstudent',
             tabBarIcon: ({color, size}) => (
-              <Text style={{ fontSize: size}}>🧑‍💻</Text>
+              <Text style={{ fontSize: size}}>📁</Text>
             )
           }}
         />
 
         <Tab.Screen
-          name='เมนู'
+          name='Menu'
           component={MenuScreen}
           options={{
             tabBarLabel: 'Menu',
             tabBarIcon: ({color, size}) => (
-              <Text style={{ fontSize: size}}>💼</Text>
+              <Text style={{ fontSize: size}}>📒</Text>
             )
           }}
         />
 
         <Tab.Screen
-          name='ตั่งค่า'
+          name='Setting'
           component={SettingScreen}
           options={{
             tabBarLabel: 'Setting',

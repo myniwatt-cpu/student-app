@@ -8,11 +8,11 @@ export default function HomeScreen() {
         <View style={styles.content}>
 
             <View style={styles.welcomeCard}>
-                <Text style={styles.Emoji}>🧑‍🦱</Text>
+                <Text style={styles.Emoji}>🧑‍🔧</Text>
                 <Text style={styles.cardTitle}>ข้อมูลของนักเรียน</Text>
                 <Text style={styles.cardText}>
-                    นายออมสิน เกิดสุข{'\n'}
-                    รหัสนักเรียน : 66209010010{'\n'}
+                    นายณิวัฒน์ วิมูลชาติ{'\n'}
+                    รหัสนักเรียน : 66209010021{'\n'}
                     สาขาวิชา : เทคโนโลยีสารสนเทศ
                 </Text>
             </View>
